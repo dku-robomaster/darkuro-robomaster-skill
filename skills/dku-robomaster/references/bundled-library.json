@@ -1,5 +1,5 @@
 {
-  "bundled_at": "2026-11-18",
+  "bundled_at": "2027-01-01",
   "source_note": "Original PDF and XLSX copies preserved byte-for-byte. Check current official versions before applying rules.",
   "rules": [
     {
@@ -142,6 +142,38 @@
       "size_bytes": 274814,
       "source_path": "",
       "source_copy_date": "2026-11-18"
+    },
+    {
+      "name": "RoboMaster 2027 机甲大师高校系列赛机器人制作规范手册V1.1.0（20261230）.pdf",
+      "original": "assets/rules-originals/RoboMaster 2027 机甲大师高校系列赛机器人制作规范手册V1.1.0（20261230）.pdf",
+      "sha256": "95b3d3c5d426871b8d48a32109ddae11df0bf7279a14ebbc2064606afbaccb0b",
+      "size_bytes": 19808615,
+      "source_path": "",
+      "source_copy_date": "2027-01-01"
+    },
+    {
+      "name": "RoboMaster 2027 机甲大师超级对抗赛比赛规则手册V1.1.0（20261230）.pdf",
+      "original": "assets/rules-originals/RoboMaster 2027 机甲大师超级对抗赛比赛规则手册V1.1.0（20261230）.pdf",
+      "sha256": "26a7a7e45f324f680b781f5fc54a01257df4d9d6ba47cb48f54efdfa48cfc424",
+      "size_bytes": 22720084,
+      "source_path": "",
+      "source_copy_date": "2027-01-01"
+    },
+    {
+      "name": "RoboMaster 2027 机甲大师超级对抗赛参赛手册V1.1.0（20261217）.pdf",
+      "original": "assets/rules-originals/RoboMaster 2027 机甲大师超级对抗赛参赛手册V1.1.0（20261217）.pdf",
+      "sha256": "78968783f0413f0a92dd8566625254b568bc6af1fe25c03d6d017161a822c8bd",
+      "size_bytes": 1184303,
+      "source_path": "",
+      "source_copy_date": "2027-01-01"
+    },
+    {
+      "name": "RoboMaster 2027 机甲大师高校系列赛通信协议 V1.0.0（20261029）.pdf",
+      "original": "assets/rules-originals/RoboMaster 2027 机甲大师高校系列赛通信协议 V1.0.0（20261029）.pdf",
+      "sha256": "109a5e2a82afd3f253a5ac15aef7bb5e0aa354c6b41e3a6ceca7fed889e619e1",
+      "size_bytes": 3435583,
+      "source_path": "",
+      "source_copy_date": "2027-01-01"
     }
   ],
   "source_copy_date": "2026-10-30",

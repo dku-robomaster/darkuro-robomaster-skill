@@ -9,7 +9,7 @@
 | 内容 | 数量 / 路径 |
 | --- | --- |
 | Skill 入口 | `skills/dku-robomaster/SKILL.md` |
-| 规则、手册、制作规范和协议原始 PDF | 19 份；Skill 内的 `assets/rules-originals/` |
+| 规则、手册、制作规范和协议原始 PDF | 23 份，位于 Skill 内的 `assets/rules-originals/` |
 | 2027 官方规则答疑 XLSX | 1 份；`assets/rules-originals/RMU2027官方规则答疑.xlsx` |
 | 战队岗位说明原始 PDF | 1 份；`assets/division-roles-original.pdf` |
 | 路径、来源、大小与 SHA-256 | `references/bundled-library.json` |
@@ -18,7 +18,9 @@
 
 文件目录只按名称与元数据定位文件，不检索资料正文。AI 使用 PDF 或电子表格读取工具打开原件，查看章节、表格、图片、附注或工作表单元格；阅读工具的能力由所使用的客户端提供。
 
-本版更新于 **2026-11-18**，PDF 副本采集记录为 **2026-10-30**，新增 XLSX 的收录日期为 **2026-11-18**，约 97 MiB。同时保留 2026 和 2027 文件。某份 2027 RMUC 英文手册位于原有 `2026/` 子目录，适用年份必须按文件名和原文确认。打包日期不等于官方实时核验日期。
+本版更新于 **2027-01-01**，原件共约 142.5 MiB。新增 2027 赛季机器人制作规范、超级对抗赛比赛规则及参赛手册（均为 V1.1.0），以及高校系列赛通信协议 V1.0.0。此前收录的 PDF 和规则答疑表继续保留。
+
+先按指定赛季、赛项、机器人和资料类型筛选，再依次优先读取年份更高、版本号更高、发布日期更晚的同类文件。版本号按数字分段比较，例如 V1.10.0 高于 V1.9.0。用户指定旧版时按指定版本查阅。某份 2027 RMUC 英文手册位于原有 `2026/` 子目录，适用年份须按文件名和原文确认。收录日期不代表官方核验日期。
 
 ## 安装
 
@@ -97,7 +99,7 @@ git remote add origin https://github.com/dku-robomaster/darkuro-robomaster-skill
 python3 tools/verify_bundle.py
 ```
 
-校验包括所有 20 份 PDF 的文件头、1 份 XLSX 的工作簿结构，所有原件的大小和 SHA-256，以及目录、Skill 引用与脚本语法；同时检查未混入文字快照。
+校验工具检查 24 份 PDF 的文件头、1 份 XLSX 的工作簿结构、所有原件的大小和 SHA-256，以及目录、Skill 引用与脚本语法，同时检查是否混入文字快照。
 
 新增规则版本时保留官方原件和原文件名，在 `references/bundled-library.json` 中登记来源路径、大小和哈希，再更新目录与日期。文件名、年份或目录只帮助定位；回答现行规则前，仍需核对 [官方公告](https://www.robomaster.com/zh-CN/resource/announcement/competition)、[规则 / 资料中心](https://bbs.robomaster.com/wiki/20204847/811012?source=7) 和最新勘误。
 
